@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/color-tap-pwa/sw.js', { scope: '/color-tap-pwa/' })})}
