@@ -29,7 +29,7 @@ Keep domain logic completely decoupled from browser APIs and DOM presentation:
   - `data/` — Concrete **Adapters** implementing `domain/` interfaces (e.g., `localStorage` persistence, Web Audio, or remote API clients).
   - `presentation/` — DOM rendering, event listeners, and UI controllers consuming `domain/` ports.
 - **Composition Root DI (`src/main.ts`):** Instantiate concrete `data/` adapters **only** at startup in `src/main.ts` and inject them into `presentation/` modules.
-- **Strict Typing:** Enable and respect strict TypeScript (`noImplicitAny`, explicit return types on exported functions, zero `any` casts, and zero `TODO` stubs).
+- **Strict Typing:** Enable and respect strict TypeScript (`noImplicitAny`, explicit return types on exported functions, zero `any` casts, and zero `TODO` stubs). Always include explicit .js file extensions on relative TypeScript imports
 
 ---
 

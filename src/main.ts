@@ -1,5 +1,5 @@
 
-import { generateRandomColor } from './color';
+import { generateRandomColor } from './color.js';
 
 const homeView = document.getElementById('home-view')!;
 const colorView = document.getElementById('color-view')!;
